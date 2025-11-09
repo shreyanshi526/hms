@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { font-family: Arial, sans-serif; color: #333; }
+    h1 { color: #2c3e50; text-align: center; }
+    .status.completed { color: green; }
+    .status.cancelled { color: red; }
+  </style>
+</head>
+<body>
+  <h1>Appointment <%= status %></h1>
+  <p>Dear <%= patientName %>,</p>
+  <p>Your appointment with Dr. <%= doctorName %> on <%= appointmentDate %> at <%= appointmentTime %> is <%= status %>.</p>
+  <% if (cancellationReason) { %>
+    <p><b>Reason:</b> <%= cancellationReason %></p>
+  <% } %>
+  <p>Thank you for choosing our clinic!</p>
+</body>
+</html>
